@@ -1,0 +1,164 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.page--auth > .main {
+  flex: 0 0 auto;
+  padding: 32px 16px;
+}
+
+.page--auth > .footer {
+  flex: 1 0 auto;
+  margin-top: 0;
+}
+
+.auth {
+  width: 100%;
+  max-width: 434px;
+  margin: 0 auto;
+  text-align: center;
+
+  &__title {
+    margin-bottom: 16px;
+  }
+
+  &__register {
+    width: 100%;
+    min-width: 0;
+    height: 60px;
+    margin-top: 16px;
+  }
+
+  @include mobile {
+
+    &__title {
+      margin-bottom: 24px;
+      font-size: 28px;
+    }
+
+    &__register {
+      height: 52px;
+    }
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: left;
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__label-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+
+    &--center {
+      justify-content: center;
+    }
+  }
+
+  &__label {
+    font-size: 20px;
+    line-height: 130%;
+  }
+
+  &__forgot {
+    color: $gray-light;
+    font-size: 20px;
+    line-height: 130%;
+    transition: color $transition;
+
+    &:hover {
+      color: $green-dark;
+    }
+  }
+
+  &__input {
+    width: 100%;
+    min-width: 0;
+    height: 50px;
+    padding: 0 22px;
+    border: 2px solid $green-light;
+    border-radius: 25px;
+    background-color: $white;
+    font-family: $font-text;
+    font-size: 20px;
+    line-height: 130%;
+    outline: none;
+    transition: border-color $transition;
+
+    &::placeholder {
+      color: $gray-light;
+    }
+
+    &:hover {
+      border-color: $beige;
+    }
+
+    &:focus {
+      border-color: $green;
+    }
+  }
+
+  &__hint {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: $gray-light;
+    font-size: 20px;
+    line-height: 130%;
+
+    img {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+  }
+
+  &__submit {
+    width: 100%;
+    min-width: 0;
+    height: 60px;
+  }
+
+  @include mobile {
+    gap: 16px;
+
+    &__label-row {
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    &__label,
+    &__forgot {
+      font-size: 16px;
+    }
+
+    &__input {
+      height: 48px;
+      padding: 0 16px;
+      font-size: 16px;
+    }
+
+    &__hint {
+      align-items: flex-start;
+      font-size: 14px;
+
+      img {
+        width: 18px;
+        height: 18px;
+      }
+    }
+
+    &__submit {
+      height: 52px;
+    }
+  }
+}

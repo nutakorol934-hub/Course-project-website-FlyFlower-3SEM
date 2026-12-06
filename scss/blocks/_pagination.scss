@@ -1,0 +1,121 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+
+  &[hidden] {
+    display: none;
+  }
+
+  &__list {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: transparent;
+    color: $green;
+    font-size: 28px;
+    cursor: pointer;
+    transition: background-color $transition,
+                color $transition;
+
+    &:hover {
+      background-color: $green-light;
+    }
+
+    &--current {
+      background-color: $green;
+      color: $white;
+
+      &:hover {
+        background-color: $green;
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid $green-dark;
+      outline-offset: 3px;
+    }
+  }
+
+  &__arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 2px solid currentColor;
+    color: $green;
+    border-radius: 50%;
+    background-color: transparent;
+    cursor: pointer;
+    transition: background-color $transition;
+
+    &:hover {
+      background-color: $green-light;
+    }
+
+    &:disabled {
+      cursor: default;
+      background-color: transparent;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $green-dark;
+      outline-offset: 3px;
+    }
+
+    svg {
+      display: block;
+      width: 28px;
+      height: 28px;
+      fill: $green;
+      transform: translateX(2px);
+    }
+
+    &--prev svg {
+      transform: translateX(-2px);
+    }
+  }
+
+  @include mobile {
+    gap: 12px;
+    margin-top: 32px;
+
+    &__list {
+      gap: 6px;
+    }
+
+    &__link {
+      width: 34px;
+      height: 34px;
+      font-size: 20px;
+    }
+
+    &__arrow {
+      width: 36px;
+      height: 36px;
+
+      svg {
+        width: 18px;
+        height: 18px;
+      }
+    }
+  }
+}

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Флористическая компания FlyFlower: авторские букеты с доставкой по городу.">
+  <title>FlyFlower — цветы с доставкой</title>
+
+  <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="scss/style.css">
+
+  <script src="js/burger.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/slider.js" defer></script>
+</head>
+<body class="page page--home">
+
+  <header class="header">
+    <div class="header__inner">
+
+      <span class="header__logo">
+        <img src="icons/logo.svg" alt="FlyFlower">
+      </span>
+
+      <nav class="header__nav nav" id="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link" href="catalog.html">Каталог</a>
+          </li>
+
+          <li class="nav__item">
+            <a class="nav__link" href="about.html">О нас</a>
+          </li>
+
+          <li class="nav__item">
+            <a class="nav__link" href="delivery.html">Доставка и оплата</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="header__burger"
+              type="button"
+              aria-label="Открыть меню"
+              aria-controls="nav"
+              aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="header__actions">
+        <a class="header__action" href="404.html" aria-label="Корзина">
+          <img src="icons/basket.svg" alt="Корзина">
+        </a>
+
+        <a class="header__action" href="login.html" aria-label="Личный кабинет">
+          <img src="icons/user.svg" alt="Личный кабинет">
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+
+      <section class="hero">
+        <h1 class="hero__title">То, что выбирают сердцем</h1>
+
+        <div class="slider" role="group" aria-label="Букеты FlyFlower">
+          <div class="slider__frame">
+            <img class="slider__image" src="images/hero-bouquet.png" alt="Авторский букет цветов">
+          </div>
+
+          <p class="slider__quote slider__quote--left">Цветы, которые говорят громче слов.</p>
+          <p class="slider__quote slider__quote--right">Когда слова заканчиваются, начинаем говорить мы.</p>
+
+          <a class="slider__link button" href="catalog.html">К каталогу</a>
+          <button class="slider__arrow slider__arrow--prev" type="button" aria-label="Предыдущий слайд">
+            <img src="icons/arrow-left.svg" alt="">
+          </button>
+          <button class="slider__arrow slider__arrow--next" type="button" aria-label="Следующий слайд">
+            <img src="icons/arrow-right.svg" alt="">
+          </button>
+        </div>
+      </section>
+
+      <section class="section">
+
+        <h2 class="section-title section-title--left">
+          Любимые букеты наших клиентов
+        </h2>
+
+        <ul class="section__body cards" data-products="1 2 3"></ul>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+
+      <div class="footer__top">
+
+        <span class="footer__logo">
+          <img src="icons/logo.svg" alt="FlyFlower" loading="lazy">
+        </span>
+
+        <nav class="footer__nav" aria-label="Меню в подвале">
+
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="delivery.html">
+                Доставка и оплата
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="catalog.html">
+                Каталог
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="about.html">
+                О нас
+              </a>
+            </li>
+          </ul>
+
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="#">
+                Политика конфиденциальности
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="#">Контакты</a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="#">FAQ</a>
+            </li>
+          </ul>
+
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+
+        <p class="footer__copyright">
+          ©2026. Ваша история в каждом лепестке.
+        </p>
+
+        <ul class="footer__socials socials">
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://t.me/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/telegram.svg" alt="Telegram">
+            </a>
+          </li>
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://vk.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/vk.svg" alt="ВКонтакте">
+            </a>
+          </li>
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/instagram.svg" alt="Instagram">
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.product {
+  display: flex;
+  gap: $gap;
+  padding-top: 24px;
+  padding-bottom: 24px;
+
+  &__gallery {
+    margin: 7px 0;
+
+    @include tablet {
+      width: 100%;
+      max-width: 564px;
+      margin: 0 auto;
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  &__title {
+    font-family: $font-text;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 62px;
+
+    @include tablet {
+      font-size: 38px;
+      line-height: 1.3;
+    }
+
+    @include mobile {
+      font-size: 28px;
+    }
+  }
+
+  &__text {
+    @media (min-width: ($tablet + 1px)) {
+      line-height: 31px;
+    }
+  }
+
+  &__price {
+    @include font-price;
+    font-size: 40px;
+    letter-spacing: 0;
+
+    @include tablet {
+      font-size: 32px;
+    }
+
+    @include mobile {
+      font-size: 26px;
+    }
+  }
+
+  & + .section {
+    padding: 24px 0 0;
+
+    .card__body {
+      padding-inline: 4px;
+    }
+
+    .card__title,
+    .card__price {
+      font-size: 24px;
+    }
+
+    .card__text {
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+
+    .card__button {
+      width: 132px;
+      min-width: 0;
+      height: 44px;
+      padding-inline: 16px;
+      border-radius: 16px;
+      font-size: 16px;
+
+      @include mobile {
+        width: 100%;
+        height: 40px;
+        padding-inline: 8px;
+      }
+    }
+
+    @media (min-width: ($tablet + 1px)) {
+      .cards {
+        display: flex;
+        flex-wrap: wrap;
+        width: calc(100% + 16px);
+        margin-inline: -8px;
+      }
+
+      .cards__item {
+        flex-basis: calc((100% - 3 * #{$gap}) / 4);
+      }
+
+      .card__text {
+        min-height: 3.9em;
+      }
+    }
+  }
+
+  &__actions {
+    display: flex;
+    gap: $gap;
+    margin-top: 16px;
+
+    .button {
+      min-width: 0;
+      padding-inline: 5px;
+      font-size: clamp(18px, 1.53vw, 22px);
+    }
+
+    @include mobile {
+      gap: 12px;
+
+      .button {
+        font-size: 18px;
+      }
+    }
+  }
+}
+
+.composition {
+  flex-grow: 1;
+  min-height: 280px;
+  margin: 16px -#{$gap} 0 0;
+  padding: 0 32px;
+  border-radius: 50px 0 0 50px;
+  background-color: $green;
+  color: $white;
+
+  @include tablet {
+    flex-grow: 0;
+    min-height: 0;
+    margin-right: 0;
+    padding: 16px 24px 20px;
+    border-radius: $radius-md;
+  }
+
+  @include mobile {
+    padding-inline: 20px;
+  }
+
+  &__title {
+    font-family: $font-title;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 130%;
+
+    @include mobile {
+      font-size: 28px;
+    }
+  }
+
+  &__list {
+    margin-top: 8px;
+    padding-left: 36px;
+
+    @include mobile {
+      padding-left: 20px;
+      font-size: 16px;
+    }
+  }
+}

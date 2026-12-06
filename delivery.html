@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Условия доставки и способы оплаты букетов FlyFlower.">
+  <title>Доставка и оплата — FlyFlower</title>
+
+  <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="scss/style.css">
+
+  <script src="js/burger.js" defer></script>
+</head>
+<body class="page page--delivery">
+
+  <header class="header">
+    <div class="header__inner">
+
+      <a class="header__logo" href="index.html" aria-label="На главную">
+        <img src="icons/logo.svg" alt="FlyFlower">
+      </a>
+
+      <nav class="header__nav nav" id="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link" href="catalog.html">Каталог</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="about.html">О нас</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link nav__link--active" aria-current="page">
+              Доставка и оплата
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="header__burger"
+              type="button"
+              aria-label="Открыть меню"
+              aria-controls="nav"
+              aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="header__actions">
+        <a class="header__action" href="404.html" aria-label="Корзина">
+          <img src="icons/basket.svg" alt="Корзина">
+        </a>
+
+        <a class="header__action" href="login.html" aria-label="Личный кабинет">
+          <img src="icons/user.svg" alt="Личный кабинет">
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+
+      <section class="section">
+
+        <h1 class="page-title">Доставка и оплата</h1>
+
+        <p class="page-lead">
+          Узнайте, как быстро мы привезём ваш букет
+          и как удобно за него заплатить
+        </p>
+
+        <div class="tariffs">
+          <table class="tariffs__table">
+            <caption class="visually-hidden">Варианты доставки: стоимость и время</caption>
+            <colgroup>
+              <col>
+              <col class="tariffs__middle">
+              <col>
+            </colgroup>
+            <tbody>
+              <tr>
+                <th scope="row">Стан&shy;дартная</th>
+                <td>10 BYN</td>
+                <td>2-4 часа</td>
+              </tr>
+              <tr>
+                <th scope="row">Экспресс</th>
+                <td>20 BYN</td>
+                <td>1-2 часа</td>
+              </tr>
+              <tr>
+                <th scope="row">Бесплатная</th>
+                <td>0 BYN</td>
+                <td>2-4 часа</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="delivery-note">
+          Мы доставляем заказы ежедневно, без выходных.
+          Точное время согласовывается с вами после оформления заказа.
+          Курьер свяжется с вами за 30–40 минут до прибытия.
+        </p>
+
+      </section>
+
+      <section class="section section--divided">
+
+        <h2 class="section-title">Как мы доставляем</h2>
+
+        <ol class="steps steps--accent">
+
+          <li class="steps__item">
+            <h3 class="steps__title">Шаг 1: Сборка</h3>
+
+            <p class="steps__text">
+              Наши флористы собирают букет в день доставки,
+              чтобы он был максимально свежим.
+            </p>
+          </li>
+
+          <li class="steps__item">
+            <h3 class="steps__title">Шаг 2: Упаковка</h3>
+
+            <p class="steps__text">
+              Мы используем специальную влажную губку
+              и крафтовую бумагу — цветы доедут в целости.
+            </p>
+          </li>
+
+          <li class="steps__item">
+            <h3 class="steps__title">Шаг 3: Передача курьеру</h3>
+
+            <p class="steps__text">
+              Курьер забирает заказ из нашей студии
+              и отправляется к вам.
+            </p>
+          </li>
+
+          <li class="steps__item">
+            <h3 class="steps__title">Шаг 4: Вручение</h3>
+
+            <p class="steps__text">
+              Курьер вручает вам букет и открытку.
+              Вы оплачиваете заказ — всё готово!
+            </p>
+          </li>
+
+        </ol>
+      </section>
+
+      <section class="section section--divided">
+
+        <h2 class="section-title">Оплата</h2>
+
+        <ul class="payment">
+
+          <li class="payment__item">
+
+            <img class="payment__icon"
+                 src="icons/payment-card.svg"
+                 alt="Банковская карта"
+                 loading="lazy">
+
+            <div class="payment__content">
+
+              <h3 class="payment__title">
+                Онлайн-оплата на сайте
+              </h3>
+
+              <p class="payment__text">
+                Принимаем карты Visa, Mastercard, Мир. 
+                Платеж проходит через защищённый шлюз (SSL-шифрование).
+                Мы не храним данные вашей карты — это безопасно.
+              </p>
+
+            </div>
+          </li>
+
+          <li class="payment__item">
+
+            <img class="payment__icon"
+                 src="icons/payment-cash.svg"
+                 alt="Наличные деньги"
+                 loading="lazy">
+
+            <div class="payment__content">
+
+              <h3 class="payment__title">
+                Наличные курьеру
+              </h3>
+
+              <p class="payment__text">
+                Оплатите заказ при получении.
+                Курьер выдаст чек.
+                Доступно при заказе на сумму до 100 BYN.
+              </p>
+
+            </div>
+          </li>
+
+          <li class="payment__item">
+
+            <img class="payment__icon"
+                 src="icons/payment-qr.svg"
+                 alt="QR-код"
+                 loading="lazy">
+
+            <div class="payment__content">
+
+              <h3 class="payment__title">
+                Оплата по QR-коду
+              </h3>
+
+              <p class="payment__text">
+                Отсканируйте QR-код на терминале курьера
+                и оплатите через мобильный банк.
+              </p>
+
+            </div>
+          </li>
+
+        </ul>
+      </section>
+
+      <section class="section section--divided cta">
+
+        <h2 class="cta__text">
+          Выберите свой идеальный букет в каталоге
+          и подарите эмоции тем, кто вам дорог.
+        </h2>
+
+        <a class="cta__button button" href="catalog.html">
+          К каталогу
+        </a>
+
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+
+      <div class="footer__top">
+
+        <a class="footer__logo" href="index.html" aria-label="На главную">
+          <img src="icons/logo.svg" alt="FlyFlower" loading="lazy">
+        </a>
+
+        <nav class="footer__nav" aria-label="Меню в подвале">
+
+          <ul class="footer__list">
+
+            <li class="footer__item">
+              <a class="footer__link" aria-current="page">
+                Доставка и оплата
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="catalog.html">
+                Каталог
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="about.html">
+                О нас
+              </a>
+            </li>
+
+          </ul>
+
+          <ul class="footer__list">
+
+            <li class="footer__item">
+              <a class="footer__link" href="#">
+                Политика конфиденциальности
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="#">Контакты</a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="#">FAQ</a>
+            </li>
+
+          </ul>
+
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+
+        <p class="footer__copyright">
+          ©2026. Ваша история в каждом лепестке.
+        </p>
+
+        <ul class="footer__socials socials">
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://t.me/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/telegram.svg" alt="Telegram">
+            </a>
+          </li>
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://vk.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/vk.svg" alt="ВКонтакте">
+            </a>
+          </li>
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/instagram.svg" alt="Instagram">
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

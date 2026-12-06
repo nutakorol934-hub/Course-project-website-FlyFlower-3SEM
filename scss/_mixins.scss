@@ -1,0 +1,124 @@
+@use "variables" as *;
+
+@mixin tablet {
+  @media (max-width: $tablet) {
+    @content;
+  }
+}
+
+@mixin mobile {
+  @media (max-width: $mobile) {
+    @content;
+  }
+}
+
+// Главный заголовок
+@mixin font-title {
+  font-family: $font-title;
+  font-weight: 400;
+  font-size: 96px;
+  line-height: 130%;
+
+  @include tablet {
+    font-size: 56px;
+  }
+
+  @include mobile {
+    font-size: 36px;
+  }
+}
+
+// Цена букета
+@mixin font-price {
+  font-family: $font-title;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  letter-spacing: -1px;
+
+  @include tablet {
+    font-size: 28px;
+  }
+
+  @include mobile {
+    font-size: 24px;
+  }
+}
+
+// Текст кнопки
+@mixin font-button {
+  font-family: $font-title;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0;
+
+  @include tablet {
+    font-size: 20px;
+  }
+
+  @include mobile {
+    font-size: 18px;
+  }
+}
+
+// Основной текст
+@mixin font-text {
+  font-family: $font-text;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 130%;
+  letter-spacing: 0;
+
+  @include tablet {
+    font-size: 18px;
+  }
+
+  @include mobile {
+    font-size: 16px;
+  }
+}
+
+// Заголовки секций
+@mixin font-subtitle {
+  font-family: $font-text;
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 130%;
+  letter-spacing: 0;
+
+  @include tablet {
+    font-size: 36px;
+  }
+
+  @include mobile {
+    font-size: 26px;
+  }
+}
+
+// Название букета
+@mixin font-card-title {
+  font-family: $font-text;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  letter-spacing: 0;
+
+  @include tablet {
+    font-size: 26px;
+  }
+
+  @include mobile {
+    font-size: 22px;
+  }
+}
+
+// Сброс стандартных стилей кнопки
+@mixin reset-button {
+  padding: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="О компании FlyFlower: наши преимущества, процесс создания букетов и отзывы клиентов.">
+  <title>О нас — FlyFlower</title>
+
+  <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="scss/style.css">
+
+  <script src="js/burger.js" defer></script>
+</head>
+<body class="page page--about">
+
+  <header class="header">
+    <div class="header__inner">
+
+      <a class="header__logo" href="index.html" aria-label="На главную">
+        <img src="icons/logo.svg" alt="FlyFlower">
+      </a>
+
+      <nav class="header__nav nav" id="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link" href="catalog.html">Каталог</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link nav__link--active" aria-current="page">О нас</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="delivery.html">Доставка и оплата</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="header__burger"
+              type="button"
+              aria-label="Открыть меню"
+              aria-controls="nav"
+              aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="header__actions">
+        <a class="header__action" href="404.html" aria-label="Корзина">
+          <img src="icons/basket.svg" alt="Корзина">
+        </a>
+        <a class="header__action" href="login.html" aria-label="Личный кабинет">
+          <img src="icons/user.svg" alt="Личный кабинет">
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+
+      <section class="section">
+        <h1 class="page-title">Дарим радость каждый день</h1>
+
+        <p class="page-lead">
+          Потому что даже обычный вторник может стать праздником
+        </p>
+
+        <div class="section__body">
+          <p class="text">
+            Мы верим, что цветы — это не просто растения.
+            Это способ сказать "я люблю тебя", "я скучаю",
+            "ты важен для меня" без единого слова.
+            Каждый букет, созданный в нашей мастерской,
+            рождается из желания сделать этот мир чуточку теплее.
+            Наши флористы вручную отбирают каждое растение,
+            чтобы вы получали только свежие и качественные цветы.
+            Мы работаем напрямую с фермерскими хозяйствами,
+            поэтому цена на наши букеты остаётся доступной,
+            а качество — безупречным.
+            Для нас важно, чтобы ваш подарок вызывал улыбку
+            и запоминался надолго.
+          </p>
+
+          <p class="text">
+            Наша команда — это больше, чем просто флористы.
+            Это художники, которые чувствуют цветы.
+            Наши мастера проходят строгий отбор и постоянное обучение,
+            чтобы вы получали букеты уровня премиум-салонов.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section--divided">
+        <h2 class="visually-hidden">Наши преимущества</h2>
+
+        <ul class="features">
+
+          <li class="features__item">
+            <img class="features__icon"
+                 src="icons/feature-plant.svg"
+                 alt="Растение">
+
+            <p class="features__text">
+              7 дней — гарантия свежести каждого букета
+            </p>
+          </li>
+
+          <li class="features__item">
+            <img class="features__icon"
+                 src="icons/feature-delivery.svg"
+                 alt="Машина доставки">
+
+            <p class="features__text">
+              2–4 часа — среднее время доставки по городу
+            </p>
+          </li>
+
+          <li class="features__item">
+            <img class="features__icon"
+                 src="icons/feature-flower.svg"
+                 alt="Цветок">
+
+            <p class="features__text">
+              500+ букетов — создаём ежемесячно
+            </p>
+          </li>
+
+          <li class="features__item">
+            <img class="features__icon"
+                 src="icons/feature-envelope.svg"
+                 alt="Конверт с сердцем">
+
+            <p class="features__text">
+              100% — индивидуальный подход к каждому заказу
+            </p>
+          </li>
+
+          <li class="features__item">
+            <img class="features__icon"
+                 src="icons/feature-cup.svg"
+                 alt="Кубок">
+
+            <p class="features__text">
+              10 лет — радуем клиентов с 2016 года
+            </p>
+          </li>
+
+          <li class="features__item">
+            <img class="features__icon"
+                 src="icons/feature-star.svg"
+                 alt="Звезда">
+
+            <p class="features__text">
+              98% — наших клиентов возвращаются снова
+            </p>
+          </li>
+
+        </ul>
+
+        <p class="section__note">
+          Мы гордимся своей репутацией и дорожим каждым клиентом.
+          Наши цифры говорят сами за себя — выбирайте нас,
+          если вам важны качество и забота.
+        </p>
+      </section>
+
+      <section class="section section--divided">
+        <h2 class="section-title">Как мы создаём ваши букеты</h2>
+
+        <ol class="steps">
+
+          <li class="steps__item">
+            <h3 class="steps__title">Шаг 1: Отбор</h3>
+
+            <p class="steps__text">
+              Мы работаем только с проверенными фермерскими хозяйствами.
+              Каждый цветок проходит строгий контроль свежести и качества.
+            </p>
+          </li>
+
+          <li class="steps__item">
+            <h3 class="steps__title">Шаг 2: Создание</h3>
+
+            <p class="steps__text">
+              Флористы вручную собирают букет по вашим пожеланиям —
+              от классики до смелых авторских решений.
+            </p>
+          </li>
+
+          <li class="steps__item">
+            <h3 class="steps__title">Шаг 3: Упаковка</h3>
+
+            <p class="steps__text">
+              Мы используем экологичные материалы и специальные технологии,
+              чтобы цветы доехали до вас в идеальном состоянии.
+            </p>
+          </li>
+
+          <li class="steps__item">
+            <h3 class="steps__title">Шаг 4: Доставка</h3>
+
+            <p class="steps__text">
+              Курьеры бережно доставляют букет в выбранное время.
+              Вы получаете красоту без лишних хлопот.
+            </p>
+          </li>
+
+        </ol>
+      </section>
+
+      <section class="section section--divided">
+        <h2 class="section-title">Что о нас говорят клиенты</h2>
+
+        <ul class="reviews">
+
+          <li class="reviews__item">
+            <article class="review">
+
+              <img class="review__avatar"
+                   src="images/review-avatar.jpg"
+                   alt="Фото клиента: Анна Коваленко"
+                   loading="lazy">
+
+              <div class="review__header">
+
+                <h3 class="review__name">Анна Коваленко</h3>
+
+                <time class="review__date" datetime="2026-06-10">
+                  10.06.2026
+                </time>
+
+                <p class="review__rating">
+                  <span class="visually-hidden">Оценка 5 из 5</span>
+                  <span aria-hidden="true">★★★★★</span>
+                </p>
+
+              </div>
+
+              <p class="review__text">
+                Заказывала букет на годовщину свадьбы.
+                Флорист учёл все пожелания, создал невероятную композицию!
+                Цветы стояли 6 дней, как свежие.
+                Спасибо команде за чуткость и профессионализм.
+              </p>
+
+            </article>
+          </li>
+
+          <li class="reviews__item">
+            <article class="review">
+
+              <img class="review__avatar"
+                   src="images/review-avatar-2.jpg"
+                   alt="Фото клиента: Мария Соколова"
+                   loading="lazy">
+
+              <div class="review__header">
+
+                <h3 class="review__name">Мария Соколова</h3>
+
+                <time class="review__date" datetime="2026-06-12">
+                  12.06.2026
+                </time>
+
+                <p class="review__rating">
+                  <span class="visually-hidden">Оценка 5 из 5</span>
+                  <span aria-hidden="true">★★★★★</span>
+                </p>
+
+              </div>
+
+              <p class="review__text">
+                Заказывала букет на годовщину свадьбы.
+                Флорист учёл все пожелания, создал невероятную композицию!
+                Цветы стояли 6 дней, как свежие.
+                Спасибо команде за чуткость и профессионализм.
+              </p>
+
+            </article>
+          </li>
+
+        </ul>
+      </section>
+
+      <section class="section section--divided cta">
+
+        <h2 class="cta__text">
+          Выберите свой идеальный букет в каталоге
+          и подарите эмоции тем, кто вам дорог.
+        </h2>
+
+        <a class="cta__button button" href="catalog.html">
+          К каталогу
+        </a>
+
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+
+      <div class="footer__top">
+
+        <a class="footer__logo" href="index.html" aria-label="На главную">
+          <img src="icons/logo.svg" alt="FlyFlower" loading="lazy">
+        </a>
+
+        <nav class="footer__nav" aria-label="Меню в подвале">
+
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="delivery.html">
+                Доставка и оплата
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="catalog.html">
+                Каталог
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" aria-current="page">
+                О нас
+              </a>
+            </li>
+          </ul>
+
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="#">
+                Политика конфиденциальности
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="#">Контакты</a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="#">FAQ</a>
+            </li>
+          </ul>
+
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+
+        <p class="footer__copyright">
+          ©2026. Ваша история в каждом лепестке.
+        </p>
+
+        <ul class="footer__socials socials">
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://t.me/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/telegram.svg" alt="Telegram">
+            </a>
+          </li>
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://vk.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/vk.svg" alt="ВКонтакте">
+            </a>
+          </li>
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/instagram.svg" alt="Instagram">
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

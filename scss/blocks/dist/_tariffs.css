@@ -1,0 +1,86 @@
+.tariffs {
+  margin-top: 24px;
+  padding: 24px 96px;
+  border-radius: 50px;
+  background-color: #DFDDCE;
+}
+.tariffs__table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 36px;
+  line-height: 1.3;
+  text-align: left;
+}
+@media (min-width: 1025px) {
+  .tariffs__table {
+    line-height: 47px;
+  }
+}
+.tariffs__table col:last-child {
+  width: 26.6667%;
+}
+.tariffs__table th,
+.tariffs__table td {
+  padding: 24px 0;
+  font-weight: 400;
+}
+.tariffs__table td {
+  white-space: nowrap;
+}
+@media (max-width: 1024px) {
+  .tariffs {
+    padding: 12px 32px;
+  }
+  .tariffs__table {
+    font-size: 24px;
+  }
+  .tariffs__table col:last-child {
+    width: auto;
+  }
+  .tariffs__table th,
+.tariffs__table td {
+    padding-block: 12px;
+  }
+  .tariffs__table td {
+    text-align: center;
+  }
+}
+@media (max-width: 767px) {
+  .tariffs {
+    padding: 8px;
+    border-radius: 30px;
+  }
+  .tariffs__table {
+    font-size: 18px;
+  }
+  .tariffs__table th,
+.tariffs__table td {
+    padding-block: 8px;
+  }
+  .tariffs__table th {
+    overflow-wrap: anywhere;
+  }
+  .tariffs__table td:last-child {
+    text-align: right;
+  }
+  .tariffs__middle {
+    width: 74px;
+  }
+}
+
+.delivery-note {
+  margin-top: 24px;
+  padding-inline: 24px;
+}
+@media (max-width: 767px) {
+  .delivery-note {
+    padding-inline: 0;
+  }
+}
+
+@media (min-width: 1025px) {
+  .page--delivery .steps__title {
+    flex: 0 0 420px;
+  }
+}

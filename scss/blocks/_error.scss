@@ -1,0 +1,51 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.error {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 60vh;
+  padding: 48px 0;
+  text-align: center;
+
+  &__code {
+    display: block;
+    color: $green;
+    font-family: $font-title;
+    font-size: clamp(120px, 22vw, 260px);
+    line-height: 1;
+    letter-spacing: -1px;
+  }
+
+  &__text {
+    max-width: 640px;
+    margin: 16px auto 32px;
+    color: $gray;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: $gap;
+  }
+
+  @include mobile {
+    min-height: 50vh;
+    padding: 32px 0;
+
+    &__code {
+      font-size: 120px;
+    }
+
+    &__title {
+      font-size: 28px;
+    }
+
+    &__text {
+      font-size: 16px;
+      margin: 16px auto 24px;
+    }
+  }
+}

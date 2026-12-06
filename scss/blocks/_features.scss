@@ -1,0 +1,66 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.features {
+  display: flex;
+
+  gap: 64px 120px;
+  margin: 0 24px 48px;
+  list-style: none;
+  text-align: center;
+
+  @include tablet {
+
+    gap: 40px 32px;
+    margin: 0 24px 32px;
+  }
+
+  @include mobile {
+
+    gap: 32px;
+    margin: 0 0 24px;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  &__icon {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 20px;
+
+    @include tablet {
+      width: 80px;
+      height: 80px;
+    }
+
+    @include mobile {
+      width: 96px;
+      height: 96px;
+      margin-bottom: 12px;
+    }
+  }
+
+  &__text {
+    max-width: 288px;
+    margin: 0 auto;
+
+    @include mobile {
+      max-width: 280px;
+      font-size: 16px;
+      line-height: 140%;
+    }
+  }
+
+  & + .section__note {
+    margin-inline: 24px;
+
+    @include mobile {
+      margin-inline: 0;
+    }
+  }
+}

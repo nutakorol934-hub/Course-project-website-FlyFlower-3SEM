@@ -1,0 +1,21 @@
+@use "fonts";
+@use "base";
+
+@use "blocks/header";
+@use "blocks/footer";
+@use "blocks/button";
+@use "blocks/card";
+@use "blocks/slider";
+@use "blocks/pagination";
+@use "blocks/form";
+@use "blocks/catalog";
+@use "blocks/product";
+@use "blocks/features";
+@use "blocks/steps";
+@use "blocks/reviews";
+@use "blocks/tariffs";
+@use "blocks/payment";
+@use "blocks/cta";
+@use "blocks/error";
+
+@use "blocks/layout";

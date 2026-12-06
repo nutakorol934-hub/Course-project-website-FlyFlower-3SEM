@@ -1,0 +1,39 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+// Призыв перейти в каталог
+.cta {
+  padding-bottom: 0;
+  text-align: center;
+
+  @media (min-width: ($tablet + 1px)) {
+    .page--delivery &__text,
+    .page--about &__text {
+      margin-inline: -$gap;
+      line-height: 47px;
+    }
+  }
+
+  &__text {
+    margin: 0 auto 24px;
+    font-size: 36px;
+    line-height: 130%;
+
+    @include tablet {
+      font-size: 32px;
+    }
+
+    @include mobile {
+      font-size: 24px;
+    }
+  }
+
+  &__button {
+    min-width: 400px;
+
+    @include mobile {
+      width: 100%;
+      min-width: 0;
+    }
+  }
+}

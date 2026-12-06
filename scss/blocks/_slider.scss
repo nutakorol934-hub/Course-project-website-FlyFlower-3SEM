@@ -1,0 +1,251 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.hero {
+  & + .section {
+    padding-bottom: 0;
+  }
+
+  &__title {
+    @include font-title;
+    text-align: center;
+    letter-spacing: -1px;
+  }
+}
+
+.slider {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(51.0417%, 588px) minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  column-gap: $gap;
+  margin-top: 16px;
+
+  &__frame {
+    grid-area: 1 / 2 / 3 / 3;
+    width: 100%;
+    overflow: hidden;
+    aspect-ratio: 1;
+    border-radius: $radius-lg;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__quote {
+    @include font-text;
+    align-self: start;
+
+    &--left {
+      grid-area: 1 / 1;
+      text-align: right;
+    }
+
+    &--right {
+      grid-area: 1 / 3;
+    }
+  }
+
+  &__link {
+    grid-area: 2 / 1;
+    justify-self: start;
+  }
+
+  &__arrow {
+    @include reset-button;
+    position: relative;
+    align-self: end;
+    width: 30px;
+    height: 30px;
+    margin-bottom: 16px;
+    border-radius: 50%;
+    z-index: 1;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: -5px;
+      z-index: -1;
+      border-radius: 50%;
+      pointer-events: none;
+      transition: background-color $transition;
+    }
+
+    @media (hover: hover) {
+      &:hover::before {
+        background-color: $green-light;
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid $green-dark;
+      outline-offset: 7px;
+
+      &::before {
+        background-color: $green-light;
+      }
+    }
+
+    &:active::before {
+      background-color: $green;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      &::before {
+        transition: none;
+      }
+    }
+
+    &--prev {
+      grid-area: 2 / 1;
+      justify-self: end;
+    }
+
+    &--next {
+      grid-area: 2 / 3;
+      justify-self: start;
+    }
+  }
+
+  @include tablet {
+    grid-template-columns: minmax(0, 588px);
+    grid-template-rows: auto auto;
+    justify-content: center;
+    gap: 20px;
+
+    &__frame {
+      grid-area: 1 / 1;
+      touch-action: pan-y;
+    }
+
+    &__quote {
+      grid-area: 1 / 1;
+      z-index: 1;
+      max-width: 62%;
+      margin: 20px;
+      padding: 8px 12px;
+      border-radius: 20px;
+      background-color: rgba($white, 0.88);
+      pointer-events: none;
+
+      &--left {
+        align-self: start;
+        justify-self: start;
+        text-align: left;
+      }
+
+      &--right {
+        align-self: end;
+        justify-self: end;
+        text-align: right;
+      }
+    }
+
+    &__arrow {
+      display: grid;
+      grid-area: 1 / 1;
+      align-self: center;
+      place-items: center;
+      width: 40px;
+      height: 40px;
+      margin: 0 12px;
+
+      &::before {
+        inset: 0;
+        background-color: rgba($white, 0.88);
+      }
+
+      &:focus-visible {
+        outline-offset: 2px;
+      }
+
+      img {
+        width: 18px;
+        height: 18px;
+      }
+
+      &--prev {
+        justify-self: start;
+      }
+
+      &--next {
+        justify-self: end;
+      }
+    }
+
+    &__link {
+      grid-area: 2 / 1;
+      width: min(100%, 360px);
+      justify-self: center;
+    }
+  }
+
+  @include mobile {
+    gap: 16px;
+
+    &__frame {
+      border-radius: $radius-md;
+    }
+
+    &__quote {
+      max-width: 68%;
+      margin: 10px;
+      font-size: 15px;
+    }
+  }
+}
+
+.gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &__main {
+    overflow: hidden;
+    aspect-ratio: 1;
+    border-radius: $radius-lg;
+
+    @include mobile {
+      border-radius: $radius-md;
+    }
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 75.17%;
+  }
+
+  &__previews {
+    display: flex;
+    gap: 24px;
+
+    @include mobile {
+      gap: 12px;
+    }
+  }
+
+  &__preview {
+    @include reset-button;
+    flex: 0 1 78px;
+    min-width: 0;
+    overflow: hidden;
+    aspect-ratio: 1;
+    border-radius: 10px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 75.17%;
+    }
+
+    &[aria-pressed="true"] img {
+      filter: brightness(0.55);
+    }
+  }
+}

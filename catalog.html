@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог букетов FlyFlower: новинки, моно-букеты, авторские и вечные букеты.">
+  <title>Каталог — FlyFlower</title>
+
+  <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="scss/style.css">
+
+  <script src="js/burger.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+</head>
+<body class="page">
+
+  <header class="header">
+    <div class="header__inner">
+
+      <a class="header__logo" href="index.html" aria-label="На главную">
+        <img src="icons/logo.svg" alt="FlyFlower">
+      </a>
+
+      <nav class="header__nav nav" id="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+
+          <li class="nav__item">
+            <a class="nav__link nav__link--active" aria-current="page">
+              Каталог
+            </a>
+          </li>
+
+          <li class="nav__item">
+            <a class="nav__link" href="about.html">
+              О нас
+            </a>
+          </li>
+
+          <li class="nav__item">
+            <a class="nav__link" href="delivery.html">
+              Доставка и оплата
+            </a>
+          </li>
+
+        </ul>
+      </nav>
+
+      <button class="header__burger"
+              type="button"
+              aria-label="Открыть меню"
+              aria-controls="nav"
+              aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="header__actions">
+
+        <a class="header__action" href="404.html" aria-label="Корзина">
+          <img src="icons/basket.svg" alt="Корзина">
+        </a>
+
+        <a class="header__action" href="login.html" aria-label="Личный кабинет">
+          <img src="icons/user.svg" alt="Личный кабинет">
+        </a>
+
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="catalog">
+
+      <aside class="catalog__sidebar">
+
+        <h1 class="catalog__title page-title">Каталог</h1>
+
+        <ul class="categories">
+
+          <li class="categories__item">
+            <button class="categories__button categories__button--active"
+                    type="button"
+                    data-category="all"
+                    aria-pressed="true">
+              Все товары
+            </button>
+          </li>
+
+          <li class="categories__item">
+            <button class="categories__button"
+                    type="button"
+                    data-category="new"
+                    aria-pressed="false">
+              Новинки
+            </button>
+          </li>
+
+          <li class="categories__item">
+            <button class="categories__button"
+                    type="button"
+                    data-category="mono"
+                    aria-pressed="false">
+              Моно-букеты
+            </button>
+          </li>
+
+          <li class="categories__item">
+            <button class="categories__button"
+                    type="button"
+                    data-category="author"
+                    aria-pressed="false">
+              Авторские
+            </button>
+          </li>
+
+          <li class="categories__item">
+            <button class="categories__button"
+                    type="button"
+                    data-category="eternal"
+                    aria-pressed="false">
+              Вечные
+            </button>
+          </li>
+
+        </ul>
+      </aside>
+
+      <section class="catalog__content">
+
+        <h2 class="visually-hidden">Букеты</h2>
+
+        <ul class="cards" id="catalog-products"></ul>
+
+        <p id="catalog-empty" hidden>
+          В данной категории пока нет товаров.
+        </p>
+
+        <nav class="pagination"
+             id="catalog-pagination"
+             aria-label="Страницы каталога">
+
+          <button class="pagination__arrow pagination__arrow--prev"
+                  id="prev-page"
+                  type="button"
+                  aria-label="Предыдущая страница">
+            <svg viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+              <path d="M6.59755 14.0485L21.61 0.367598C22.1026 -0.122533 22.9016 -0.122533 23.3942 0.367598C23.8868 0.857692 23.8868 1.65292 23.3942 2.14305L9.28695 15L23.3929 27.8569C23.8856 28.3471 23.8856 29.1423 23.3929 29.6324C22.9003 30.1225 22.1014 30.1225 21.6088 29.6324L6.5963 15.9515C6.33374 15.6902 6.22116 15.3438 6.2387 15.0013C6.22238 14.6574 6.33491 14.3111 6.59755 14.0485Z"/>
+            </svg>
+          </button>
+
+          <ul class="pagination__list" id="pagination-list"></ul>
+
+          <button class="pagination__arrow pagination__arrow--next"
+                  id="next-page"
+                  type="button"
+                  aria-label="Следующая страница">
+            <svg viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+              <path d="M23.4024 14.0485L8.39001 0.367598C7.89738 -0.122533 7.09843 -0.122533 6.6058 0.367598C6.11317 0.857692 6.11317 1.65292 6.6058 2.14305L20.7131 15L6.60705 27.8569C6.11442 28.3471 6.11442 29.1423 6.60705 29.6324C7.09968 30.1225 7.89863 30.1225 8.39122 29.6324L23.4037 15.9515C23.6663 15.6902 23.7788 15.3438 23.7613 15.0013C23.7776 14.6574 23.6651 14.3111 23.4024 14.0485Z"/>
+            </svg>
+          </button>
+
+        </nav>
+
+        <noscript>
+          Для просмотра каталога необходимо включить JavaScript.
+        </noscript>
+
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+
+      <div class="footer__top">
+
+        <a class="footer__logo" href="index.html" aria-label="На главную">
+          <img src="icons/logo.svg" alt="FlyFlower" loading="lazy">
+        </a>
+
+        <nav class="footer__nav" aria-label="Меню в подвале">
+
+          <ul class="footer__list">
+
+            <li class="footer__item">
+              <a class="footer__link" href="delivery.html">
+                Доставка и оплата
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" aria-current="page">
+                Каталог
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="about.html">
+                О нас
+              </a>
+            </li>
+
+          </ul>
+
+          <ul class="footer__list">
+
+            <li class="footer__item">
+              <a class="footer__link" href="#">
+                Политика конфиденциальности
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="#">
+                Контакты
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="#">
+                FAQ
+              </a>
+            </li>
+
+          </ul>
+
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+
+        <p class="footer__copyright">
+          ©2026. Ваша история в каждом лепестке.
+        </p>
+
+        <ul class="footer__socials socials">
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://t.me/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/telegram.svg" alt="Telegram">
+            </a>
+          </li>
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://vk.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/vk.svg" alt="ВКонтакте">
+            </a>
+          </li>
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/instagram.svg" alt="Instagram">
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

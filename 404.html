@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Страница не найдена.">
+  <title>Страница не найдена — FlyFlower</title>
+
+  <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="scss/style.css">
+
+  <script src="js/burger.js" defer></script>
+</head>
+<body class="page">
+
+  <header class="header">
+    <div class="header__inner">
+
+      <a class="header__logo" href="index.html" aria-label="На главную">
+        <img src="icons/logo.svg" alt="FlyFlower">
+      </a>
+
+      <nav class="header__nav nav" id="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+
+          <li class="nav__item">
+            <a class="nav__link" href="catalog.html">Каталог</a>
+          </li>
+
+          <li class="nav__item">
+            <a class="nav__link" href="about.html">О нас</a>
+          </li>
+
+          <li class="nav__item">
+            <a class="nav__link" href="delivery.html">
+              Доставка и оплата
+            </a>
+          </li>
+
+        </ul>
+      </nav>
+
+      <button class="header__burger"
+              type="button"
+              aria-label="Открыть меню"
+              aria-controls="nav"
+              aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="header__actions">
+
+        <span class="header__action">
+          <img src="icons/basket.svg" alt="Корзина">
+        </span>
+
+        <a class="header__action" href="login.html" aria-label="Личный кабинет">
+          <img src="icons/user.svg" alt="Личный кабинет">
+        </a>
+
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+
+      <section class="error">
+
+        <h1 class="error__title page-title">
+          <span class="error__code">404</span>
+          Страница не найдена
+        </h1>
+
+        <p class="error__text text">
+          Кажется, этот букет уже разобрали.
+          Возможно, страница была удалена
+          или вы ошиблись в адресе.
+        </p>
+
+        <div class="error__actions">
+          <a class="button" href="index.html">
+            На главную
+          </a>
+        </div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+
+      <div class="footer__top">
+
+        <a class="footer__logo" href="index.html" aria-label="На главную">
+          <img src="icons/logo.svg" alt="FlyFlower" loading="lazy">
+        </a>
+
+        <nav class="footer__nav" aria-label="Меню в подвале">
+
+          <ul class="footer__list">
+
+            <li class="footer__item">
+              <a class="footer__link" href="delivery.html">
+                Доставка и оплата
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="catalog.html">
+                Каталог
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="about.html">
+                О нас
+              </a>
+            </li>
+
+          </ul>
+
+          <ul class="footer__list">
+
+            <li class="footer__item">
+              <a class="footer__link" href="#">
+                Политика конфиденциальности
+              </a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="#">Контакты</a>
+            </li>
+
+            <li class="footer__item">
+              <a class="footer__link" href="#">FAQ</a>
+            </li>
+
+          </ul>
+
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+
+        <p class="footer__copyright">
+          ©2026. Ваша история в каждом лепестке.
+        </p>
+
+        <ul class="footer__socials socials">
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://t.me/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/telegram.svg" alt="Telegram">
+            </a>
+          </li>
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://vk.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/vk.svg" alt="ВКонтакте">
+            </a>
+          </li>
+
+          <li class="socials__item">
+            <a class="socials__link"
+               href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+              <img src="icons/instagram.svg" alt="Instagram">
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

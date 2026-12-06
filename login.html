@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Вход в личный кабинет FlyFlower.">
+  <title>Вход в кабинет — FlyFlower</title>
+
+  <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="scss/style.css">
+
+  <script src="js/form.js" defer></script>
+</head>
+<body class="page page--auth">
+
+  <header class="header header--simple">
+    <div class="header__inner">
+      <a class="header__logo" href="index.html" aria-label="На главную">
+        <img src="icons/logo.svg" alt="FlyFlower">
+      </a>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="auth">
+      <h1 class="auth__title page-title">Вход в кабинет</h1>
+
+      <form class="auth__form form" action="#" method="post">
+        <div class="form__field">
+          <div class="form__label-row form__label-row--center">
+            <label class="form__label" for="phone">
+              Номер телефона:
+            </label>
+          </div>
+
+          <input class="form__input"
+                 type="tel"
+                 id="phone"
+                 name="phone"
+                 placeholder="+375 (29) 123-45-67"
+                 autocomplete="tel"
+                 required
+                 aria-describedby="phone-hint">
+
+          <p class="form__hint" id="phone-hint">
+            <img src="icons/info.svg" alt="Подсказка">
+            Формат номера указан в поле
+          </p>
+        </div>
+
+        <div class="form__field">
+          <div class="form__label-row">
+            <label class="form__label" for="password">
+              Пароль:
+            </label>
+
+            <a class="form__forgot" href="#">
+              Забыли пароль?
+            </a>
+          </div>
+
+          <input class="form__input"
+                 type="password"
+                 id="password"
+                 name="password"
+                 placeholder="· · · · · · · ·"
+                 autocomplete="current-password"
+                 required
+                 aria-describedby="password-hint">
+
+          <p class="form__hint" id="password-hint">
+            <img src="icons/info.svg" alt="Подсказка">
+            Минимум 8 символов
+          </p>
+        </div>
+
+        <button class="form__submit button button--wide" type="submit">
+          Войти
+        </button>
+      </form>
+
+      <a class="auth__register button button--outline" href="#">
+        Зарегистрироваться
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer footer--simple">
+    <div class="footer__inner">
+      <ul class="socials">
+        <li class="socials__item">
+          <a class="socials__link"
+             href="https://t.me/"
+             target="_blank"
+             rel="noopener noreferrer">
+            <img src="icons/telegram.svg" alt="Telegram">
+          </a>
+        </li>
+
+        <li class="socials__item">
+          <a class="socials__link"
+             href="https://vk.com/"
+             target="_blank"
+             rel="noopener noreferrer">
+            <img src="icons/vk.svg" alt="ВКонтакте">
+          </a>
+        </li>
+
+        <li class="socials__item">
+          <a class="socials__link"
+             href="https://www.instagram.com/"
+             target="_blank"
+             rel="noopener noreferrer">
+            <img src="icons/instagram.svg" alt="Instagram">
+          </a>
+        </li>
+      </ul>
+
+      <p class="footer__copyright">
+        © 2026. Ваша история в каждом лепестке.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Авторский букет “Облако роз”: состав, цена и доставка.">
+  <title>“Облако роз” — FlyFlower</title>
+
+  <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="scss/style.css">
+
+  <script src="js/burger.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+</head>
+<body class="page">
+
+  <header class="header">
+    <div class="header__inner">
+      <a class="header__logo" href="index.html" aria-label="На главную">
+        <img src="icons/logo.svg" alt="FlyFlower">
+      </a>
+
+      <nav class="header__nav nav" id="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link" href="catalog.html">Каталог</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="about.html">О нас</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="delivery.html">Доставка и оплата</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="header__burger"
+              type="button"
+              aria-label="Открыть меню"
+              aria-controls="nav"
+              aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="header__actions">
+        <a class="header__action" href="404.html" aria-label="Корзина">
+          <img src="icons/basket.svg" alt="Корзина">
+        </a>
+        <a class="header__action" href="login.html" aria-label="Личный кабинет">
+          <img src="icons/user.svg" alt="Личный кабинет">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+
+      <section class="product">
+
+        <div class="product__gallery gallery">
+          <div class="gallery__main">
+            <img class="gallery__image"
+                 src="images/bouquet-detail.jpg"
+                 alt="Облако роз — букет целиком">
+          </div>
+          <div class="gallery__previews" role="group" aria-label="Фотографии букета">
+            <button class="gallery__preview" type="button" aria-label="Облако роз — букет целиком" aria-pressed="true">
+              <img src="images/bouquet-detail.jpg" alt="" width="78" height="78">
+            </button>
+            <button class="gallery__preview" type="button" aria-label="Облако роз — цветы слева" aria-pressed="false">
+              <img src="images/bouquet-left.jpg" alt="" width="78" height="78">
+            </button>
+            <button class="gallery__preview" type="button" aria-label="Облако роз — цветы справа" aria-pressed="false">
+              <img src="images/bouquet-right.jpg" alt="" width="78" height="78">
+            </button>
+            <button class="gallery__preview" type="button" aria-label="Облако роз — розы в центре" aria-pressed="false">
+              <img src="images/bouquet-center.jpg" alt="" width="78" height="78">
+            </button>
+            <button class="gallery__preview" type="button" aria-label="Облако роз — стебли и стеклянная ваза" aria-pressed="false">
+              <img src="images/bouquet-vase.jpg" alt="" width="78" height="78">
+            </button>
+          </div>
+        </div>
+
+        <div class="product__info">
+          <h1 class="product__title">“Облако роз”</h1>
+
+          <p class="product__price">150 BYN</p>
+
+          <p class="product__text text">
+            Созданный под впечатлением от мягкого света заката,
+            «Облако Роз» — это авторский букет, который приносит
+            в дом уют и лёгкость. Каждый цветок вручную выбран
+            за свою свежесть и нежность, чтобы подарок говорил
+            о вашей заботе и внимании.
+          </p>
+
+          <div class="product__composition composition">
+            <h2 class="composition__title">Состав:</h2>
+
+            <ul class="composition__list">
+              <li>Пыльная роза ранункулюс</li>
+              <li>Эвкалипт сорта Silver Dollar</li>
+              <li>Кремовые пионы</li>
+              <li>Дикий хамелациум</li>
+            </ul>
+          </div>
+
+          <div class="product__actions">
+            <a class="button" href="404.html">
+              В корзину
+            </a>
+
+            <a class="button button--outline" href="delivery.html">Запланировать доставку</a>
+          </div>
+        </div>
+
+      </section>
+
+      <section class="section section--divided">
+        <h2 class="section-title">Вам также может понравиться</h2>
+
+        <ul class="section__body cards" data-products="3 6 7 17"></ul>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+
+      <div class="footer__top">
+        <a class="footer__logo" href="index.html" aria-label="На главную">
+          <img src="icons/logo.svg" alt="FlyFlower" loading="lazy">
+        </a>
+
+        <nav class="footer__nav" aria-label="Меню в подвале">
+
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="delivery.html">Доставка и оплата</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="catalog.html">Каталог</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="about.html">О нас</a>
+            </li>
+          </ul>
+
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="#">Политика конфиденциальности</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#">Контакты</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#">FAQ</a>
+            </li>
+          </ul>
+
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          ©2026. Ваша история в каждом лепестке.
+        </p>
+
+        <ul class="footer__socials socials">
+          <li class="socials__item">
+            <a class="socials__link" href="https://t.me/" target="_blank" rel="noopener noreferrer">
+              <img src="icons/telegram.svg" alt="Telegram">
+            </a>
+          </li>
+
+          <li class="socials__item">
+            <a class="socials__link" href="https://vk.com/" target="_blank" rel="noopener noreferrer">
+              <img src="icons/vk.svg" alt="ВКонтакте">
+            </a>
+          </li>
+
+          <li class="socials__item">
+            <a class="socials__link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+              <img src="icons/instagram.svg" alt="Instagram">
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

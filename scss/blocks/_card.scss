@@ -1,0 +1,136 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.cards {
+  display: flex;
+
+  gap: 32px $gap ;
+  list-style: none;
+
+  @include mobile {
+
+    max-width: 420px;
+    margin: 0 auto;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  &__image-wrap {
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+    border-radius: $radius-sm;
+    transition: box-shadow $transition;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  &:hover &__image-wrap {
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  }
+
+  &:hover &__image {
+    transform: scale(1.05);
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 8px 8px 0;
+  }
+
+  &__title {
+    @include font-card-title;
+  }
+
+  &__link {
+    transition: color $transition;
+
+    &:hover {
+      color: $green-dark;
+    }
+  }
+
+  &__text {
+    flex-grow: 1;
+    margin-bottom: 16px;
+    color: $gray;
+    @include font-text;
+  }
+
+  &__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  &__price {
+    @include font-price;
+    white-space: nowrap;
+    letter-spacing: 0px;
+  }
+}
+@include mobile {
+  .cards {
+
+    max-width: none;
+    width: 100%;
+    gap: 24px 12px;
+  }
+
+  .card {
+    min-width: 0;
+
+    &__image-wrap {
+      aspect-ratio: 1;
+    }
+
+    &__image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    &__body {
+      padding: 8px 0 0;
+    }
+
+    &__title {
+      font-size: 18px;
+      overflow-wrap: anywhere;
+    }
+
+    &__text {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    &__footer {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 8px;
+    }
+
+    &__price {
+      font-size: 22px;
+    }
+
+    &__button {
+      width: 100%;
+      min-width: 0;
+      height: 40px;
+      padding: 0 8px;
+      font-size: 16px;
+    }
+  }
+}
